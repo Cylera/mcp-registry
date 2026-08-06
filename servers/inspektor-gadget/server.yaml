@@ -15,7 +15,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/111520143?s=200&v=4
 source:
   project: https://github.com/inspektor-gadget/ig-mcp-server
-  commit: 76a830050948e790ac27a511dd7f2abaf6b24d20
+  commit: 32e48f93ef8486c1918989248671843f3f27de2f
 run:
   command:
     - -gadget-discoverer=artifacthub
